@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bella Napoli Pizzaria — Sabores tradicionais italianos preparados com ingredientes selecionados.">
+    <title>Bella Napoli — Pizzaria</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header" id="inicio">
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <a class="navbar-brand logo-text" href="#inicio">Bella Napoli</a>
+                <button class="navbar-toggler" type="button" id="btnMenuMobile" aria-label="Abrir menu de navegacao" aria-expanded="false" aria-controls="menuNavegacao">
+                    <span class="hamburguer-linha"></span>
+                    <span class="hamburguer-linha"></span>
+                    <span class="hamburguer-linha"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuNavegacao">
+                    <ul class="navbar-nav ms-auto gap-lg-2">
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="#inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="#sobre">Sobre</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="#cardapio">Cardapio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="#galeria">Galeria</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="#contato">Contato</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+    <section class="hero-section" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-12 col-lg-7 hero-conteudo">
+                    <span class="hero-tag">Desde 1998 em Napoles</span>
+                    <h1 class="hero-titulo">
+                        Sabores que<br>
+                        <span class="hero-titulo--destaque">contam historia</span>
+                    </h1>
+                    <p class="hero-descricao">Receitas tradicionais italianas preparadas com ingredientes selecionados, direto do forno para a sua mesa.</p>
+                    <a href="#cardapio" class="btn btn-hero">Ver Cardapio</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="secao sobre-secao" id="sobre">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-12 col-lg-6">
+                    <div class="sobre-imagem-wrapper">
+                        <img src="assets/imagens/pizza-margherita.png" alt="Pizza Margherita recém-saída do forno com ingredientes frescos" class="sobre-imagem img-fluid">
+                        <div class="sobre-badge">
+                            <span class="sobre-badge__numero">25+</span>
+                            <span class="sobre-badge__texto">Anos de<br>Tradicao</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <span class="secao-tag">Nossa Historia</span>
+                    <h2 class="secao-titulo">Uma fatia de Italia<br>no coracao do Brasil</h2>
+
+                    <p class="sobre-texto">
+                        A Bella Napoli nasceu em 1998 do sonho do chef Giovanni Rossi,
+                        que trouxe da cidade de Napoles as receitas da sua familia para
+                        encantar o paladar brasileiro. Cada pizza é feita com massa
+                        fermentada por 48 horas e molho de tomates San Marzano importados.
+                    </p>
+
+                    <p class="sobre-texto">
+                        Aqui nao usamos atalhos. Do preparo da massa ao momento em que
+                        a pizza sai do forno a lenha, cada detalhe é tratado com cuidado
+                        e respeito pela tradicao italiana.
+                    </p>
+                    <div class="row g-3 mt-2">
+                        <div class="col-6">
+                            <div class="diferencial-item">
+                                <div class="diferencial-icone">F</div>
+                                <p class="diferencial-texto">Forno a lenha tradicional</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="diferencial-item">
+                                <div class="diferencial-icone">M</div>
+                                <p class="diferencial-texto">Massa fermentada 48h</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="diferencial-item">
+                                <div class="diferencial-icone">I</div>
+                                <p class="diferencial-texto">Ingredientes importados</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="diferencial-item">
+                                <div class="diferencial-icone">R</div>
+                                <p class="diferencial-texto">Receitas de familia</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="secao cardapio-secao" id="cardapio">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="secao-tag">O que preparamos para voce</span>
+                <h2 class="secao-titulo">Nosso Cardapio</h2>
+            </div>
+            <div class="filtro-container mb-5" role="group" aria-label="Filtrar pizzas por categoria">
+                <button class="btn-filtro ativo" data-filtro="todas">Todas</button>
+                <button class="btn-filtro" data-filtro="tradicional">Tradicionais</button>
+                <button class="btn-filtro" data-filtro="especial">Especiais</button>
+            </div>
+            <div class="row g-4" id="gridCardapio">
+                <div class="col-12 col-sm-6 col-xl-3 card-pizza-wrapper" data-categoria="tradicional">
+                    <div class="card card-pizza">
+                        <div class="card-pizza__imagem-wrapper">
+                            <img src="assets/imagens/pizza-calabresa.png" alt="Pizza Calabresa com molho especial, mussarela e calabresa fatiada" class="card-pizza__imagem">
+                            <span class="card-pizza__tag">Tradicional</span>
+                        </div>
+                        <div class="card-pizza__corpo">
+                            <h3 class="card-pizza__nome">Calabresa</h3>
+                            <p class="card-pizza__descricao">
+                                Molho especial, queijo mussarela e calabresa fatiada sobre massa crocante.
+                            </p>
+                            <div class="card-pizza__rodape">
+                                <span class="card-pizza__preco">R$ 49,90</span>
+                                <a href="#contato" class="btn btn-pedir">Pedir</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-3 card-pizza-wrapper" data-categoria="tradicional">
+                    <div class="card card-pizza">
+                        <div class="card-pizza__imagem-wrapper">
+                            <img src="assets/imagens/pizza-margherita2.png" alt="Pizza Margherita com molho de tomate, mussarela fresca e manjericao" class="card-pizza__imagem">
+                            <span class="card-pizza__tag">Tradicional</span>
+                        </div>
+                        <div class="card-pizza__corpo">
+                            <h3 class="card-pizza__nome">Margherita</h3>
+                            <p class="card-pizza__descricao">
+                                Molho de tomate San Marzano, queijo mussarela de bufala e manjericao fresco.
+                            </p>
+                            <div class="card-pizza__rodape">
+                                <span class="card-pizza__preco">R$ 52,90</span>
+                                <a href="#contato" class="btn btn-pedir">Pedir</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-3 card-pizza-wrapper" data-categoria="especial">
+                    <div class="card card-pizza">
+                        <div class="card-pizza__imagem-wrapper">
+                            <img src="assets/imagens/pizza-portuguesa.png" alt="Pizza Portuguesa com presunto, ovos, cebola e azeitonas" class="card-pizza__imagem">
+                            <span class="card-pizza__tag card-pizza__tag--especial">Especial</span>
+                        </div>
+                        <div class="card-pizza__corpo">
+                            <h3 class="card-pizza__nome">Portuguesa</h3>
+                            <p class="card-pizza__descricao">
+                                Presunto cozido, ovos, cebola roxa, azeitonas e mussarela generosa.
+                            </p>
+                            <div class="card-pizza__rodape">
+                                <span class="card-pizza__preco">R$ 54,90</span>
+                                <a href="#contato" class="btn btn-pedir">Pedir</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-xl-3 card-pizza-wrapper" data-categoria="especial">
+                    <div class="card card-pizza">
+                        <div class="card-pizza__imagem-wrapper">
+                            <img src="assets/imagens/pizza-frango.png" alt="Pizza de Frango com Catupiry cremoso e frango desfiado" class="card-pizza__imagem">
+                            <span class="card-pizza__tag card-pizza__tag--especial">Especial</span>
+                        </div>
+                        <div class="card-pizza__corpo">
+                            <h3 class="card-pizza__nome">Frango com Catupiry</h3>
+                            <p class="card-pizza__descricao">
+                                Frango desfiado temperado, catupiry original cremoso e mussarela.
+                            </p>
+                            <div class="card-pizza__rodape">
+                                <span class="card-pizza__preco">R$ 56,90</span>
+                                <a href="#contato" class="btn btn-pedir">Pedir</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="secao galeria-secao" id="galeria">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="secao-tag">Direto do nosso forno</span>
+                <h2 class="secao-titulo">Galeria</h2>
+            </div>
+            <div class="galeria-grid">
+
+                <div class="galeria-item galeria-item--grande">
+                    <img src="assets/imagens/pizza-margherita2.png" alt="Pizza Margherita com ingredientes frescos vista de cima" class="galeria-imagem">
+                    <div class="galeria-overlay">
+                        <p class="galeria-overlay__texto">Margherita</p>
+                    </div>
+                </div>
+
+                <div class="galeria-item">
+                    <img src="assets/imagens/pizza-calabresa2.png" alt="Pizza Calabresa fatiada com molho especial" class="galeria-imagem">
+                    <div class="galeria-overlay">
+                        <p class="galeria-overlay__texto">Calabresa</p>
+                    </div>
+                </div>
+                <div class="galeria-item">
+                    <img src="assets/imagens/pizza-frango2.png" alt="Pizza de Frango com Catupiry cremoso" class="galeria-imagem">
+                    <div class="galeria-overlay">
+                        <p class="galeria-overlay__texto">Frango com Catupiry</p>
+                    </div>
+                </div>
+                <div class="galeria-item">
+                    <img src="assets/imagens/pizza-portuguesa2.png" alt="Pizza Portuguesa com varios ingredientes" class="galeria-imagem">
+                    <div class="galeria-overlay">
+                        <p class="galeria-overlay__texto">Portuguesa</p>
+                    </div>
+                </div>
+
+                <div class="galeria-item">
+                    <img src="assets/imagens/borda-calabresa.png" alt="Detalhe da borda crocante da pizza Calabresa" class="galeria-imagem">
+                    <div class="galeria-overlay">
+                        <p class="galeria-overlay__texto">Detalhe da Borda</p>
+                    </div>
+                </div>
+
+                <div class="galeria-item">
+                    <img src="assets/imagens/fatia-margherita.png" alt="Pizza Margherita sendo fatiada" class="galeria-imagem">
+                    <div class="galeria-overlay">
+                        <p class="galeria-overlay__texto">Hora de Servir</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="secao contato-secao" id="contato">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="secao-tag">Fale com a gente</span>
+                <h2 class="secao-titulo">Entre em Contato</h2>
+            </div>
+            <div class="row g-5 justify-content-center">
+                <div class="col-12 col-lg-4">
+                    <div class="info-contato">
+                        <div class="info-item">
+                            <div class="info-item__icone">L</div>
+                            <div>
+                                <p class="info-item__titulo">Endereço</p>
+                                <p class="info-item__texto">Rua das Oliveiras, 142<br>Bela Vista — Sao Paulo, SP</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-item__icone">T</div>
+                            <div>
+                                <p class="info-item__titulo">Telefone</p>
+                                <p class="info-item__texto">(11) 3456-7890</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-item__icone">H</div>
+                            <div>
+                                <p class="info-item__titulo">Horario</p>
+                                <p class="info-item__texto">Segunda a Domingo<br> 18:00 as 23:30</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-7">
+                    <form class="formulario-contato" id="formularioContato" novalidate>
+                        <div class="row g-3">
+                            <div class="col-12 col-sm-6">
+                                <label class="form-label label-custom" for="inputNome">Nome completo</label>
+                                <input type="text" class="form-control input-custom" id="inputNome" name="nome" placeholder="Seu nome" required>
+                                <span class="campo-erro" id="erroNome"></span>
+                            </div>
+                            <div class="col-12 col-sm-6">
+                                <label class="form-label label-custom" for="inputEmail">E-mail</label>
+                                <input type="email" class="form-control input-custom" id="inputEmail" name="email" placeholder="seu@email.com" required>
+                                <span class="campo-erro" id="erroEmail"></span>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label label-custom" for="inputTelefone">Telefone</label>
+                                <input type="tel" class="form-control input-custom" id="inputTelefone" name="telefone" placeholder="(11) 99999-0000">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label label-custom" for="inputMensagem">Mensagem</label>
+                                <textarea class="form-control input-custom" id="inputMensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
+                                <span class="campo-erro" id="erroMensagem"></span>
+                            </div>
+
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-enviar w-100">Enviar Mensagem</button>
+                            </div>
+                            <div class="col-12">
+                                <div class="alerta-sucesso" id="alertaSucesso" style="display: none;">
+                                    Mensagem enviada com sucesso! Entraremos em contato em breve.
+                                </div>
+                            </div>
+
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4 align-items-start">
+                <div class="col-12 col-md-4">
+                    <p class="footer-logo">Bella Napoli</p>
+                    <p class="footer-descricao">
+                        Tradicao italiana servida com amor desde 1998.
+                        Ingredientes selecionados, receitas de familia.
+                    </p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <p class="footer-titulo-coluna">Navegacao</p>
+                    <ul class="footer-lista">
+                        <li><a href="#inicio" class="footer-link">Inicio</a></li>
+                        <li><a href="#sobre" class="footer-link">Sobre</a></li>
+                        <li><a href="#cardapio" class="footer-link">Cardapio</a></li>
+                        <li><a href="#galeria" class="footer-link">Galeria</a></li>
+                        <li><a href="#contato" class="footer-link">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-4">
+                    <p class="footer-titulo-coluna">Informacoes</p>
+                    <p class="footer-info">Rua das Oliveiras, 142 — Bela Vista</p>
+                    <p class="footer-info">Sao Paulo, SP — CEP 01310-100</p>
+                    <p class="footer-info">(11) 3456-7890</p>
+                    <p class="footer-info">Seg a Dom: 18:00 as 23:30</p>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>Pizzaria Fícticia. Made by Guilherme Lima Ramos. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
